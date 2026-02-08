@@ -1,2 +1,3 @@
 hero file
 another line
+third line
